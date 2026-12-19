@@ -1,3 +1,5 @@
+<p align="center"><img src="icon.png" width="128" alt="Quad and rider from the game's main menu"></p>
+
 # ATV Offroad Fury 2 recomp
 
 A native Windows version of the PlayStation 2 game **ATV Offroad Fury 2**. The game's program has been translated into PC code (a static recompilation), so it runs without an emulator. It adds higher resolutions, widescreen and Xbox button pictures. If you also own **ATV Offroad Fury**, its tracks, quads, music and Pro-Career are added to the menus of ATV Offroad Fury 2.
@@ -76,7 +78,7 @@ This is the game's own two-console cable mode (i.LINK), carried over the network
 
 ## Source code
 
-This repository is the source. See [BUILDING.md](BUILDING.md) to build it, and [docs/](docs/) for how the game and the port work. Nothing from either game is in the repository: the build makes its C++ from your own copy of the game's program.
+This repository is the source. See [BUILDING.md](BUILDING.md) to build it, and [docs/](docs/) for how the game and the port work. Apart from the icon (a picture of the quad and rider from the game's main menu), nothing from either game is in the repository: the build makes its C++ from your own copy of the game's program.
 
 ## Licences
 
@@ -84,4 +86,4 @@ This repository is the source. See [BUILDING.md](BUILDING.md) to build it, and [
 - Uses **FFmpeg** (libavcodec, libavutil), built LGPL-only, as separate DLLs for the game's movies and compressed textures. FFmpeg is licensed under the GNU LGPL 2.1 (`licenses/FFmpeg-LGPL-2.1.txt`). Its source is at https://ffmpeg.org/download.html. You may replace the two DLLs with your own build of the same version.
 - Contains the GS swizzle tables from **Play!**, Copyright (c) 2006-2026 Jean-Philip Desjardins, BSD 2-clause licence (`licenses/Play-BSD-2.txt`).
 
-ATV Offroad Fury and ATV Offroad Fury 2 are trademarks of their respective owners. This project is not affiliated with or endorsed by them, and it contains none of the games' disc data.
+ATV Offroad Fury and ATV Offroad Fury 2 are trademarks of their respective owners. This project is not affiliated with or endorsed by them, and it contains none of the games' disc data. The icon shows the quad and rider of ATV Offroad Fury 2's main menu.

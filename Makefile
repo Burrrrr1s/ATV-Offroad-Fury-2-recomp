@@ -50,12 +50,17 @@ build/vu/%.o: gen_vu1/%.cpp runtime/vu1_core.h runtime/rt.h runtime/ps2rt.h runt
 	$(CXX) $(RTFLAGS) -w -c $< -o $@
 
 LIBS     := -static -lgdi32 -luser32 -lwinmm -ld3d11 -ldxgi -ld3dcompiler_47 -ldxguid -lole32 -luuid -lhid -lsetupapi -lcomdlg32 -lws2_32 -liphlpapi -lz ffmpeg/lib/libavcodec.dll.a ffmpeg/lib/libavutil.dll.a
-build/atv2.exe: $(GEN_OBJ) $(RT_OBJ) $(VU_OBJ)
+# the exe icon (res/atv2.ico)
+build/rt/icon.o: res/atv2.rc res/atv2.ico
+	@mkdir -p build/rt
+	windres -i res/atv2.rc -o $@ --include-dir res
+
+build/atv2.exe: $(GEN_OBJ) $(RT_OBJ) $(VU_OBJ) build/rt/icon.o
 	$(CXX) -o $@ $^ -mwindows $(LIBS)
 	cp ffmpeg/bin/avcodec-*.dll ffmpeg/bin/avutil-*.dll build/
 
 test: build/test/atv2.exe
-build/test/atv2.exe: $(GEN_OBJ) $(RT_OBJ) $(VU_OBJ)
+build/test/atv2.exe: $(GEN_OBJ) $(RT_OBJ) $(VU_OBJ) build/rt/icon.o
 	@mkdir -p build/test
 	$(CXX) -o $@ $^ $(LIBS)
 	cp ffmpeg/bin/avcodec-*.dll ffmpeg/bin/avutil-*.dll build/test/

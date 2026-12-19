@@ -486,6 +486,7 @@ void window_start() {
         wc.hInstance = GetModuleHandleA(nullptr);
         wc.lpszClassName = "AtvGS";
         wc.hCursor = LoadCursor(nullptr, IDC_ARROW);
+        wc.hIcon = LoadIconA(wc.hInstance, MAKEINTRESOURCEA(1)); // the quad (res/atv2.ico)
         RegisterClassA(&wc);
         initDisplay();
         int hh = std::max(896, GetSystemMetrics(SM_CYSCREEN) * 3 / 4); // three quarters of the screen height
