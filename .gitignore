@@ -1,0 +1,18 @@
+# made by the game when it runs: personal settings, saves and logs (never upload these)
+atv.cfg
+atv.log
+host/
+
+# made by the build from your own copy of the game (never upload these: they come from the game's program)
+SCUS_972.11
+scus_972.11
+SCUS_971.04
+*.iso
+gen/
+gen_vu1/
+build/
+
+# test output
+run/
+run_*/
+*.bmp

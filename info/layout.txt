@@ -1,0 +1,5 @@
+# code ranges (start end, hex, end exclusive) and the static-constructor table (CodeWarrior __static_init)
+# ATV Offroad Fury 2 has one RWX segment 0x100000-0x460f80; code, data and the VU microcode are all in it (docs\00-overview.md)
+code 00100000 003b5630
+code 0044c100 00451670
+ctors 00451670 00451900

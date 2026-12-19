@@ -1,0 +1,28 @@
+Third-party code in this project
+================================
+
+runtime/gs.cpp - GS local-memory swizzle tables (block/column layouts for PSMCT32/Z32/CT16/CT16S/Z16/Z16S/T8/T4)
+  are taken from Play! (https://github.com/jpd002/Play-), Source/gs/GsPixelFormats.cpp.
+  Licence: BSD 2-clause, Copyright (c) 2006-2026, Jean-Philip Desjardins. Full text: licenses/Play-BSD-2.txt
+
+ffmpeg/ - FFmpeg (libavcodec, libavutil), built LGPL-only with the MPEG-2 decoder, used as separate DLLs for the
+  game's movies and compressed textures. Licence: GNU LGPL 2.1. Full text: licenses/FFmpeg-LGPL-2.1.txt
+  Source: https://ffmpeg.org/download.html
+
+Reference-only (no code copied, GPL): pcsx2, PS2Recomp.
+Reference-only (headers/constants): ps2sdk (AFL 2.0).
+
+--------------------------------------------------------------------------------
+zlib (linked into atv2.exe; used for the games' .res archives)
+--------------------------------------------------------------------------------
+Copyright (C) 1995-2024 Jean-loup Gailly and Mark Adler
+
+This software is provided 'as-is', without any express or implied warranty. In no event will the authors be held liable
+for any damages arising from the use of this software. Permission is granted to anyone to use this software for any
+purpose, including commercial applications, and to alter it and redistribute it freely, subject to the following
+restrictions:
+1. The origin of this software must not be misrepresented; you must not claim that you wrote the original software. If
+   you use this software in a product, an acknowledgment in the product documentation would be appreciated but is not
+   required.
+2. Altered source versions must be plainly marked as such, and must not be misrepresented as being the original software.
+3. This notice may not be removed or altered from any source distribution.
